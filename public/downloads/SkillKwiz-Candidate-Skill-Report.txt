@@ -1,0 +1,18 @@
+SkillKwiz Candidate Skill Report
+=================================
+
+Report status: Demonstration file
+Candidate: Sample Candidate
+Company: SkillKwiz
+Skills: C#, Java, SQL
+Percentile score: 85
+Location: Bangalore
+
+Summary
+-------
+This dummy report stands in for a verified SkillKwiz skill report.
+Assessments are conducted in secure centers, and authenticated reports
+are shared so employers do not have to repeat technical interviews.
+
+This file was generated for the website demonstration.
+It is not a live assessment result and is not stored on a server.
